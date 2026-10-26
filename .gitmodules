@@ -1,0 +1,3 @@
+[submodule "vendor/private"]
+	path = vendor/private
+	url = http://10.0.0.1/private.git
